@@ -4,7 +4,7 @@ ENV DEBIAN_FRONTEND=noninteractive
 
 RUN apt-get update && apt-get install -y \
     build-essential cmake ninja-build git curl ca-certificates \
-    gdb clang clang-tidy clang-format \
+    gdb clang clang-tidy clang-format clangd \
     libboost-all-dev \
     sudo \
     && rm -rf /var/lib/apt/lists/*
